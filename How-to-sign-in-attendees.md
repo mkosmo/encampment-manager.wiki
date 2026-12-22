@@ -5,9 +5,11 @@ Use **Accountability** to sign someone in when they arrive at encampment. If the
 1. Open your event and select **Accountability**.
 2. Under **Find attendee by CAPID**, enter the attendee's CAPID and select **Look up**. You can also select the camera icon to scan their barcode.
 
+![Find attendee by CAPID with the camera and Look up buttons](images/sign-in/lookup.png)
+
 If you don't have a CAPID, go to **Attendees**, enter the person's name in the search box, and select their name. If you can't find them, select **Clear filters** and try again.
 
-![Find attendee by CAPID with the camera and Look up buttons](images/sign-in/lookup.png)
+<img width="1177" height="325" alt="image" src="https://github.com/user-attachments/assets/f4ffbe53-0219-44a0-aac8-3fe91754e8ac" />
 
 ## Sign the attendee in
 
